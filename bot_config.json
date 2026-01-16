@@ -1,0 +1,8 @@
+{
+  "github_repo": "",
+  "github_token": "",
+  "slack_webhook_url": "",
+  "check_interval": 3600,
+  "state_file": "last_commit_state.json"
+}
+
